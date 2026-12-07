@@ -17,4 +17,4 @@ Bluetooth, Wi-Fi, веб-сервер, интерфейсы для встраи�
 | --- | --- | --- |
 | | [**NaSDeck**](https://github.com/NaBrIks/NaSDeck) | Сенсорный пульт на ESP32-S3 для управления OBS Studio и запуска команд через .NET-агент. |
 | <a href="https://github.com/NaBrIks/NaSeqMen/blob/main/docs/images/preview.jpg"><img src="https://raw.githubusercontent.com/NaBrIks/NaSeqMen/main/docs/images/preview.jpg" width="112" alt="Визуальный редактор связей NaSeqMen"></a> | [**NaSeqMen**](https://github.com/NaBrIks/NaSeqMen) | Визуальный редактор связей между устройствами ввода, горячими клавишами, OBS Studio и скриптами C#. |
-| | [**ESP32-BLETPMS-and-more**](https://github.com/NaBrIks/ESP32-BLETPMS-and-more) | Автомобильное приложение на ESP32. Показывает давление и температуру шин с BLE-датчиков на дисплее и в браузере. |
+| | [**NaDash**](https://github.com/NaBrIks/NaDash) | Бортовая панель на ESP32 для авто и мото. Показывает давление и температуру шин с BLE-датчиков на дисплее и в браузере. |
