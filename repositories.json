@@ -1,0 +1,80 @@
+[
+  {
+    "name": "NaWServer",
+    "path": "NaWServer",
+    "url": "https://github.com/NaBrIks/NaWServer.git",
+    "branch": "main",
+    "kind": "library-cpp",
+    "publishes": ["idf-component:nawserver", "cmake:NaWServer"],
+    "dependsOn": []
+  },
+  {
+    "name": "NaWFstore",
+    "path": "NaWFstore",
+    "url": "https://github.com/NaBrIks/NaWFstore.git",
+    "branch": "main",
+    "kind": "library-cpp",
+    "publishes": ["idf-component:nawfstore"],
+    "dependsOn": []
+  },
+  {
+    "name": "NaBTools",
+    "path": "NaBTools",
+    "url": "https://github.com/NaBrIks/NaBTools.git",
+    "branch": "main",
+    "kind": "library-cpp",
+    "publishes": ["idf-component:nabtools"],
+    "dependsOn": []
+  },
+  {
+    "name": "NaCBORUIforLVGL",
+    "path": "NaCBORUIforLVGL",
+    "url": "https://github.com/NaBrIks/NaCBORUIforLVGL.git",
+    "branch": "master",
+    "kind": "library-hybrid",
+    "publishes": ["idf-component:nacboruiforlvgl", "nuget:NaCBORUI.Codecs"],
+    "dependsOn": ["NaWServer (optional examples/integrations)"]
+  },
+  {
+    "name": "NaCBORUIDesigner",
+    "path": "NaCBORUIDesigner",
+    "url": "https://github.com/NaBrIks/NaCBORUIDesigner.git",
+    "branch": "main",
+    "kind": "app-and-sdk-dotnet",
+    "publishes": ["nuget:NaCBORUI.Designer.Abstractions", "nuget:NaCBORUI.Designer.Core"],
+    "dependsOn": ["SPLA (nuget)", "NaCBORUIforLVGL (nuget:NaCBORUI.Codecs)"]
+  },
+  {
+    "name": "NaSeqMen",
+    "path": "NaSeqMen",
+    "url": "https://github.com/NaBrIks/NaSeqMen.git",
+    "branch": "main",
+    "kind": "app-and-sdk-dotnet",
+    "publishes": ["nuget:NaSeqMen.Core"],
+    "dependsOn": []
+  },
+  {
+    "name": "NaSDeck",
+    "path": "NaSDeck",
+    "url": "https://github.com/NaBrIks/NaSDeck.git",
+    "branch": "main",
+    "kind": "product-hybrid",
+    "publishes": ["plugin:NaSDeck.DesignerPlugin", "plugin:NaSDeck.SeqMenPlugin"],
+    "dependsOn": [
+      "NaCBORUIforLVGL (idf + nuget)",
+      "NaWServer (idf)",
+      "NaWFstore (idf)",
+      "NaCBORUIDesigner (nuget:Abstractions)",
+      "NaSeqMen (nuget:Core)"
+    ]
+  },
+  {
+    "name": "NaDash",
+    "path": "NaDash",
+    "url": "https://github.com/NaBrIks/NaDash.git",
+    "branch": "main",
+    "kind": "product-cpp",
+    "publishes": [],
+    "dependsOn": ["NaCBORUIforLVGL (idf)", "NaWServer (idf)", "NaWFstore (idf)", "NaBTools (idf)"]
+  }
+]

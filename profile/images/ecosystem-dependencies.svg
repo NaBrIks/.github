@@ -1,0 +1,280 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="720" viewBox="0 0 1160 720" role="img" aria-labelledby="svg-title svg-desc">
+  <title id="svg-title">Экосистема NaBrIks — карта односторонних зависимостей</title>
+  <desc id="svg-desc">Схема зависимостей библиотек C++ (ESP-IDF), пакетов NuGet (.NET) и прикладных продуктов NaBrIks строго сверху вниз.</desc>
+  <defs>
+    <filter id="card-shadow" x="-4%" y="-6%" width="108%" height="116%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrow-cpp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arrow-ble" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#0284C7"/>
+    </marker>
+    <marker id="arrow-dotnet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#7C3AED"/>
+    </marker>
+    <marker id="arrow-spla" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#059669"/>
+    </marker>
+    <marker id="arrow-plugin" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <!-- Фон карточки -->
+  <rect width="1160" height="720" rx="16" fill="#FAF8F3" stroke="#E2DBD0" stroke-width="1.5"/>
+
+  <!-- Шапка -->
+  <g font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif">
+    <text x="36" y="40" font-size="20" font-weight="700" fill="#1E293B">Экосистема NaBrIks — карта односторонних зависимостей</text>
+    <text x="36" y="61" font-size="12.5" fill="#64748B">Поток зависимостей строго сверху вниз · без циклов и жёстких межрепозиторных путей</text>
+
+    <!-- Легенда -->
+    <g transform="translate(650, 26)">
+      <rect x="0" y="0" width="160" height="30" rx="8" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+      <line x1="12" y1="15" x2="32" y2="15" stroke="#2563EB" stroke-width="2.2"/>
+      <circle cx="32" cy="15" r="2.5" fill="#2563EB"/>
+      <text x="40" y="19" font-size="11.5" font-weight="600" fill="#1E40AF">idf_component (C++)</text>
+
+      <rect x="170" y="0" width="146" height="30" rx="8" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1"/>
+      <line x1="182" y1="15" x2="202" y2="15" stroke="#7C3AED" stroke-width="2.2"/>
+      <circle cx="202" cy="15" r="2.5" fill="#7C3AED"/>
+      <text x="210" y="19" font-size="11.5" font-weight="600" fill="#5B21B6">NuGet (.NET)</text>
+
+      <rect x="326" y="0" width="150" height="30" rx="8" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1"/>
+      <line x1="338" y1="15" x2="358" y2="15" stroke="#D97706" stroke-width="2.2"/>
+      <circle cx="358" cy="15" r="2.5" fill="#D97706"/>
+      <text x="366" y="19" font-size="11.5" font-weight="600" fill="#92400E">SDK плагинов</text>
+    </g>
+  </g>
+
+  <!-- Линии зависимостей (строго планарные, без пересечений) -->
+  <g fill="none" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <!-- NaBTools -> NaDash -->
+    <path data-from="NaBTools" data-to="NaDash" data-kind="cpp" d="M 140 186 L 140 552" stroke="#0284C7" marker-end="url(#arrow-ble)"/>
+
+    <!-- NaWFstore -> NaDash & NaSDeck -->
+    <path data-from="NaWFstore" data-to="NaDash" data-kind="cpp" d="M 346 186 L 346 534 Q 346 542 338 542 L 233 542 Q 225 542 225 549 L 225 552" stroke="#2563EB" marker-end="url(#arrow-cpp)"/>
+    <path data-from="NaWFstore" data-to="NaSDeck" data-kind="cpp" d="M 346 186 L 346 534 Q 346 542 354 542 L 542 542 Q 550 542 550 549 L 550 552" stroke="#2563EB" marker-end="url(#arrow-cpp)"/>
+    <circle data-from="NaWFstore" data-targets="NaDash,NaSDeck" data-kind="cpp" cx="346" cy="538" r="3" fill="#2563EB"/>
+
+    <!-- NaWServer -> NaCBORUIforLVGL (опциональные интеграции/примеры) -->
+    <path data-from="NaWServer" data-to="NaCBORUIforLVGL" data-kind="cpp" d="M 697 186 L 697 224" stroke="#2563EB" stroke-dasharray="5 4" marker-end="url(#arrow-cpp)"/>
+
+    <!-- NaWServer -> NaDash & NaSDeck -->
+    <path data-from="NaWServer" data-to="NaDash" data-kind="cpp" d="M 600 186 L 600 200 Q 600 208 592 208 L 380 208 Q 372 208 372 216 L 372 520 Q 372 528 364 528 L 363 528 Q 358 528 358 536 L 358 552" stroke="#2563EB" marker-end="url(#arrow-cpp)"/>
+    <path data-from="NaWServer" data-to="NaSDeck" data-kind="cpp" d="M 600 186 L 600 200 Q 600 208 592 208 L 380 208 Q 372 208 372 216 L 372 520 Q 372 528 380 528 L 597 528 Q 605 528 605 536 L 605 552" stroke="#2563EB" marker-end="url(#arrow-cpp)"/>
+    <circle data-from="NaWServer" data-targets="NaDash,NaSDeck" data-kind="cpp" cx="372" cy="524" r="3" fill="#2563EB"/>
+
+    <!-- NaCBORUIforLVGL -> NaDash & NaSDeck (C++) -->
+    <path data-from="NaCBORUIforLVGL" data-to="NaDash" data-kind="cpp" d="M 465 344 L 465 508 Q 465 516 457 516 L 423 516 Q 415 516 415 524 L 415 552" stroke="#2563EB" marker-end="url(#arrow-cpp)"/>
+    <path data-from="NaCBORUIforLVGL" data-to="NaSDeck" data-kind="cpp" d="M 465 344 L 465 508 Q 465 516 473 516 L 652 516 Q 660 516 660 524 L 660 552" stroke="#2563EB" marker-end="url(#arrow-cpp)"/>
+    <circle data-from="NaCBORUIforLVGL" data-targets="NaDash,NaSDeck" data-kind="cpp" cx="465" cy="512" r="3" fill="#2563EB"/>
+
+    <!-- NaCBORUIforLVGL -> NaSDeck (NuGet NaCBORUI.Codecs) -->
+    <path data-from="NaCBORUIforLVGL" data-to="NaSDeck" data-kind="dotnet" d="M 510 344 L 510 498 Q 510 506 518 506 L 767 506 Q 775 506 775 514 L 775 552" stroke="#7C3AED" marker-end="url(#arrow-dotnet)"/>
+
+    <!-- NaCBORUIforLVGL -> NaCBORUIDesigner (NuGet) -->
+    <path data-from="NaCBORUIforLVGL" data-to="NaCBORUIDesigner" data-kind="dotnet" d="M 754 344 L 754 390" stroke="#7C3AED" marker-end="url(#arrow-dotnet)"/>
+
+    <!-- SPLA -> NaCBORUIDesigner (NuGet) -->
+    <path data-from="SPLA" data-to="NaCBORUIDesigner" data-kind="dotnet" d="M 885 186 L 885 362 Q 885 370 877 370 L 803 370 Q 795 370 795 378 L 795 390" stroke="#059669" marker-end="url(#arrow-spla)"/>
+
+    <!-- Плагины -> NaSDeck -->
+    <path data-from="NaCBORUIDesigner" data-to="NaSDeck" data-kind="plugin" d="M 808 498 L 808 552" stroke="#D97706" marker-end="url(#arrow-plugin)"/>
+    <path data-from="NaSeqMen" data-to="NaSDeck" data-kind="plugin" d="M 986 498 L 986 552" stroke="#D97706" marker-end="url(#arrow-plugin)"/>
+  </g>
+
+  <!-- СЛОЙ 1: БАЗОВЫЕ БИБЛИОТЕКИ -->
+  <g font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif">
+    <!-- NaBTools -->
+    <g data-node="NaBTools" filter="url(#card-shadow)" cursor="pointer">
+      <rect x="36" y="88" width="246" height="98" rx="12" fill="#ECFEFF" stroke="#38BDF8" stroke-width="1.5"/>
+      <rect x="36" y="88" width="6" height="98" rx="3" fill="#0284C7"/>
+      <rect x="52" y="102" width="36" height="36" rx="9" fill="#CFFAFE"/>
+      <!-- Иконка Bluetooth / BLE -->
+      <g transform="translate(58, 108)" fill="none" stroke="#0284C7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M6 7l10 10-5 5V2l5 5L6 17"/>
+        <path d="M18 9a4 4 0 0 1 0 6"/>
+      </g>
+      <text x="98" y="117" font-size="14.5" font-weight="700" fill="#0C4A6E">NaBTools</text>
+      <rect x="184" y="102" width="86" height="20" rx="6" fill="#E0F2FE"/>
+      <text x="227" y="115.5" font-size="10.5" font-weight="600" fill="#0369A1" text-anchor="middle">ESP-IDF · C++</text>
+      <text x="98" y="135" font-size="11.5" fill="#0E7490">Bluetooth / BLE стек</text>
+      <text x="52" y="168" font-size="11.5" fill="#334155">Сканирование, парсинг пакетов</text>
+    </g>
+
+    <!-- NaWFstore -->
+    <g data-node="NaWFstore" filter="url(#card-shadow)" cursor="pointer">
+      <rect x="300" y="88" width="246" height="98" rx="12" fill="#EFF6FF" stroke="#60A5FA" stroke-width="1.5"/>
+      <rect x="300" y="88" width="6" height="98" rx="3" fill="#2563EB"/>
+      <rect x="316" y="102" width="36" height="36" rx="9" fill="#DBEAFE"/>
+      <!-- Иконка Wi-Fi -->
+      <g transform="translate(322, 108)" fill="none" stroke="#2563EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 9a13 13 0 0 1 18 0"/>
+        <path d="M6.5 13a8 8 0 0 1 11 0"/>
+        <path d="M10 17a3 3 0 0 1 4 0"/>
+        <circle cx="12" cy="20" r="1" fill="#2563EB"/>
+      </g>
+      <text x="362" y="117" font-size="14.5" font-weight="700" fill="#1E3A8A">NaWFstore</text>
+      <rect x="448" y="102" width="86" height="20" rx="6" fill="#DBEAFE"/>
+      <text x="491" y="115.5" font-size="10.5" font-weight="600" fill="#1D4ED8" text-anchor="middle">ESP-IDF · C++</text>
+      <text x="362" y="135" font-size="11.5" fill="#1E40AF">Менеджер Wi-Fi сетей</text>
+      <text x="316" y="168" font-size="11.5" fill="#334155">Профили NVS (NWF1), автовозврат</text>
+    </g>
+
+    <!-- NaWServer -->
+    <g data-node="NaWServer" filter="url(#card-shadow)" cursor="pointer">
+      <rect x="564" y="88" width="266" height="98" rx="12" fill="#EEF4FF" stroke="#60A5FA" stroke-width="1.5"/>
+      <rect x="564" y="88" width="6" height="98" rx="3" fill="#1D4ED8"/>
+      <rect x="580" y="102" width="36" height="36" rx="9" fill="#DBEAFE"/>
+      <!-- Иконка Сервер / Сеть -->
+      <g transform="translate(586, 108)" fill="none" stroke="#1D4ED8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="4" width="18" height="6" rx="2"/>
+        <rect x="3" y="14" width="18" height="6" rx="2"/>
+        <circle cx="7" cy="7" r="1" fill="#1D4ED8"/>
+        <circle cx="7" cy="17" r="1" fill="#1D4ED8"/>
+        <path d="M12 17h5"/>
+      </g>
+      <text x="626" y="117" font-size="14.5" font-weight="700" fill="#1E3A8A">NaWServer</text>
+      <rect x="718" y="102" width="100" height="20" rx="6" fill="#DBEAFE"/>
+      <text x="768" y="115.5" font-size="10.5" font-weight="600" fill="#1D4ED8" text-anchor="middle">C++17 · Кросспл.</text>
+      <text x="626" y="135" font-size="11.5" fill="#1E40AF">HTTP · WebSocket · SSE</text>
+      <text x="580" y="168" font-size="11.5" fill="#334155">ESP32, Pico 2 W, Windows, Linux</text>
+    </g>
+
+    <!-- SPLA -->
+    <g data-node="SPLA" filter="url(#card-shadow)" cursor="pointer">
+      <rect x="858" y="88" width="266" height="98" rx="12" fill="#ECFDF5" stroke="#34D399" stroke-width="1.5"/>
+      <rect x="858" y="88" width="6" height="98" rx="3" fill="#059669"/>
+      <rect x="874" y="102" width="36" height="36" rx="9" fill="#D1FAE5"/>
+      <!-- Иконка ИИ-движок / узлы -->
+      <g transform="translate(880, 108)" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="3"/>
+        <circle cx="5" cy="6" r="2"/>
+        <circle cx="19" cy="6" r="2"/>
+        <circle cx="5" cy="18" r="2"/>
+        <circle cx="19" cy="18" r="2"/>
+        <path d="M6.8 7.5L9.8 10M17.2 7.5L14.2 10M6.8 16.5L9.8 14M17.2 16.5L14.2 14"/>
+      </g>
+      <text x="920" y="117" font-size="14.5" font-weight="700" fill="#064E3B">SPLA</text>
+      <rect x="1024" y="102" width="88" height="20" rx="6" fill="#D1FAE5"/>
+      <text x="1068" y="115.5" font-size="10.5" font-weight="600" fill="#047857" text-anchor="middle">NuGet · .NET</text>
+      <text x="920" y="135" font-size="11.5" fill="#047857">ИИ-агенты, LLM, MCP</text>
+      <text x="874" y="168" font-size="11.5" fill="#334155">Agent · OpenRouter · SPLA.Mcp</text>
+    </g>
+
+    <!-- СЛОЙ 2: КОНТРАКТЫ И КОДЕКИ -->
+    <g data-node="NaCBORUIforLVGL" filter="url(#card-shadow)" cursor="pointer">
+      <rect x="396" y="228" width="444" height="116" rx="12" fill="#F5F3FF" stroke="#A78BFA" stroke-width="1.6"/>
+      <rect x="396" y="228" width="6" height="116" rx="3" fill="#7C3AED"/>
+      <rect x="414" y="242" width="36" height="36" rx="9" fill="#EDE9FE"/>
+      <!-- Иконка Слои UI / CBOR -->
+      <g transform="translate(420, 248)" fill="none" stroke="#7C3AED" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="4" width="18" height="12" rx="2"/>
+        <path d="M8 20h8M12 16v4"/>
+        <path d="M7 9h4M7 12h10"/>
+      </g>
+      <text x="460" y="257" font-size="15" font-weight="700" fill="#4C1D95">NaCBORUIforLVGL</text>
+      <rect x="650" y="241" width="176" height="22" rx="6" fill="#EDE9FE"/>
+      <text x="738" y="255.5" font-size="10.5" font-weight="600" fill="#6D28D9" text-anchor="middle">Единый владелец contracts/</text>
+      <text x="460" y="276" font-size="11.5" fill="#5B21B6">Golden-тесты JSON ↔ CBOR и генерация всех 3 сред:</text>
+
+      <!-- Три выходных артефакта -->
+      <rect x="414" y="302" width="132" height="28" rx="7" fill="#DBEAFE" stroke="#93C5FD" stroke-width="1"/>
+      <text x="480" y="320" font-size="11" font-weight="600" fill="#1E40AF" text-anchor="middle">C++ LVGL Runtime</text>
+
+      <rect x="554" y="302" width="120" height="28" rx="7" fill="#FEF3C7" stroke="#FCD34D" stroke-width="1"/>
+      <text x="614" y="320" font-size="11" font-weight="600" fill="#92400E" text-anchor="middle">JS Web Editor</text>
+
+      <rect x="682" y="302" width="144" height="28" rx="7" fill="#EDE9FE" stroke="#C4B5FD" stroke-width="1"/>
+      <text x="754" y="320" font-size="11" font-weight="600" fill="#5B21B6" text-anchor="middle">NuGet: Codecs (C#)</text>
+    </g>
+
+    <!-- СЛОЙ 3: ПЛАТФОРМЫ .NET И SDK -->
+    <!-- NaCBORUIDesigner -->
+    <g data-node="NaCBORUIDesigner" filter="url(#card-shadow)" cursor="pointer">
+      <rect x="528" y="394" width="296" height="104" rx="12" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.5"/>
+      <rect x="528" y="394" width="6" height="104" rx="3" fill="#4F46E5"/>
+      <rect x="544" y="408" width="36" height="36" rx="9" fill="#E0E7FF"/>
+      <!-- Иконка Studio доки / дизайн -->
+      <g transform="translate(550, 414)" fill="none" stroke="#4F46E5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="3" width="18" height="18" rx="2"/>
+        <path d="M9 3v18M9 14h12"/>
+      </g>
+      <text x="590" y="423" font-size="14.5" font-weight="700" fill="#312E81">NaCBORUIDesigner</text>
+      <rect x="590" y="432" width="124" height="18" rx="5" fill="#E0E7FF"/>
+      <text x="652" y="444.5" font-size="10.5" font-weight="600" fill="#4338CA" text-anchor="middle">MAUI · Win / Android</text>
+      <text x="544" y="468" font-size="11.5" fill="#334155">Визуальный Studio-редактор + чат SPLA</text>
+      <text x="544" y="485" font-size="11" font-weight="600" fill="#4338CA">NuGet: Designer.Abstractions · Razor</text>
+    </g>
+
+    <!-- NaSeqMen -->
+    <g data-node="NaSeqMen" filter="url(#card-shadow)" cursor="pointer">
+      <rect x="848" y="394" width="276" height="104" rx="12" fill="#FFFBEB" stroke="#FBBF24" stroke-width="1.5"/>
+      <rect x="848" y="394" width="6" height="104" rx="3" fill="#D97706"/>
+      <rect x="864" y="408" width="36" height="36" rx="9" fill="#FEF3C7"/>
+      <!-- Иконка Графовый коммутатор -->
+      <g transform="translate(870, 414)" fill="none" stroke="#B45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="5" cy="7" r="2.5"/>
+        <circle cx="5" cy="17" r="2.5"/>
+        <circle cx="19" cy="12" r="2.5"/>
+        <path d="M7.5 8l9 3.5M7.5 16l9-3.5"/>
+      </g>
+      <text x="910" y="423" font-size="14.5" font-weight="700" fill="#78350F">NaSeqMen</text>
+      <rect x="1008" y="408" width="104" height="20" rx="6" fill="#FEF3C7"/>
+      <text x="1060" y="421.5" font-size="10.5" font-weight="600" fill="#B45309" text-anchor="middle">.NET 11 · Win</text>
+      <text x="910" y="441" font-size="11.5" fill="#92400E">Графовый коммутатор</text>
+      <text x="864" y="468" font-size="11.5" fill="#334155">События, значения, действия и плагины</text>
+      <text x="864" y="485" font-size="11" font-weight="600" fill="#B45309">NuGet: NaSeqMen.Core</text>
+    </g>
+
+    <!-- СЛОЙ 4: ПРИКЛАДНЫЕ ПРОДУКТЫ -->
+    <!-- NaDash -->
+    <g data-node="NaDash" filter="url(#card-shadow)" cursor="pointer">
+      <rect x="36" y="556" width="414" height="122" rx="12" fill="#FFF1F2" stroke="#FB7185" stroke-width="1.6"/>
+      <rect x="36" y="556" width="6" height="122" rx="3" fill="#E11D48"/>
+      <rect x="54" y="572" width="38" height="38" rx="9" fill="#FFE4E6"/>
+      <!-- Иконка Спидометр / Панель -->
+      <g transform="translate(61, 579)" fill="none" stroke="#BE123C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4.5 16a9 9 0 1 1 15 0"/>
+        <path d="M12 13l3.5-4.5"/>
+        <circle cx="12" cy="14" r="1.5" fill="#BE123C"/>
+      </g>
+      <text x="104" y="588" font-size="15.5" font-weight="700" fill="#881337">NaDash</text>
+      <rect x="278" y="572" width="156" height="22" rx="6" fill="#FFE4E6"/>
+      <text x="356" y="586.5" font-size="10.5" font-weight="600" fill="#BE123C" text-anchor="middle">Главный проект · ESP32</text>
+      <text x="104" y="608" font-size="11.5" fill="#9F1239">Бортовая панель авто и мото</text>
+      <text x="54" y="638" font-size="12" fill="#334155">Датчики шин BLE (TPMS), экран LVGL, хранилище FS</text>
+      <text x="54" y="658" font-size="11.5" fill="#64748B">Потребляет: NaBTools · NaWFstore · NaWServer · NaCBORUI</text>
+    </g>
+
+    <!-- NaSDeck -->
+    <g data-node="NaSDeck" filter="url(#card-shadow)" cursor="pointer">
+      <rect x="486" y="556" width="638" height="122" rx="12" fill="#FFF7ED" stroke="#FB923C" stroke-width="1.6"/>
+      <rect x="486" y="556" width="6" height="122" rx="3" fill="#EA580C"/>
+      <rect x="504" y="572" width="38" height="38" rx="9" fill="#FFEDD5"/>
+      <!-- Иконка Сенсорный пульт / фейдеры -->
+      <g transform="translate(511, 579)" fill="none" stroke="#C2410C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="6" y1="4" x2="6" y2="20"/>
+        <circle cx="6" cy="9" r="2.2" fill="#FFF7ED"/>
+        <line x1="12" y1="4" x2="12" y2="20"/>
+        <circle cx="12" cy="15" r="2.2" fill="#FFF7ED"/>
+        <line x1="18" y1="4" x2="18" y2="20"/>
+        <circle cx="18" cy="10" r="2.2" fill="#FFF7ED"/>
+      </g>
+      <text x="554" y="588" font-size="15.5" font-weight="700" fill="#7C2D12">NaSDeck</text>
+      <rect x="942" y="572" width="166" height="22" rx="6" fill="#FFEDD5"/>
+      <text x="1025" y="586.5" font-size="10.5" font-weight="600" fill="#C2410C" text-anchor="middle">Продукт + Плагины</text>
+      <text x="554" y="608" font-size="11.5" fill="#9A3412">Универсальный сенсорный пульт (под любой экран и профиль)</text>
+
+      <!-- Два внутренних модуля NaSDeck -->
+      <rect x="504" y="624" width="242" height="38" rx="8" fill="#FFEDD5" stroke="#FDBA74" stroke-width="1"/>
+      <text x="625" y="647" font-size="11.5" font-weight="600" fill="#9A3412" text-anchor="middle">Прошивка: LVGL · OBS · MIDI/HID</text>
+
+      <rect x="758" y="624" width="350" height="38" rx="8" fill="#FEF3C7" stroke="#FCD34D" stroke-width="1"/>
+      <text x="933" y="647" font-size="11.5" font-weight="600" fill="#92400E" text-anchor="middle">.NET: Agent · DesignerPlugin · SeqMenPlugin</text>
+    </g>
+  </g>
+</svg>
