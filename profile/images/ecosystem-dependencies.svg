@@ -54,26 +54,26 @@
     <!-- NaBTools -> NaDash -->
     <path data-from="NaBTools" data-to="NaDash" data-kind="cpp" d="M 140 186 L 140 552" stroke="#0284C7" marker-end="url(#arrow-ble)"/>
 
-    <!-- NaWFstore -> NaDash & NaSDeck -->
+    <!-- NaWFstore -> NaDash & NaFlexDeck -->
     <path data-from="NaWFstore" data-to="NaDash" data-kind="cpp" d="M 346 186 L 346 534 Q 346 542 338 542 L 233 542 Q 225 542 225 549 L 225 552" stroke="#2563EB" marker-end="url(#arrow-cpp)"/>
-    <path data-from="NaWFstore" data-to="NaSDeck" data-kind="cpp" d="M 346 186 L 346 534 Q 346 542 354 542 L 542 542 Q 550 542 550 549 L 550 552" stroke="#2563EB" marker-end="url(#arrow-cpp)"/>
-    <circle data-from="NaWFstore" data-targets="NaDash,NaSDeck" data-kind="cpp" cx="346" cy="538" r="3" fill="#2563EB"/>
+    <path data-from="NaWFstore" data-to="NaFlexDeck" data-kind="cpp" d="M 346 186 L 346 534 Q 346 542 354 542 L 542 542 Q 550 542 550 549 L 550 552" stroke="#2563EB" marker-end="url(#arrow-cpp)"/>
+    <circle data-from="NaWFstore" data-targets="NaDash,NaFlexDeck" data-kind="cpp" cx="346" cy="538" r="3" fill="#2563EB"/>
 
     <!-- NaWServer -> NaCBORUIforLVGL (опциональные интеграции/примеры) -->
     <path data-from="NaWServer" data-to="NaCBORUIforLVGL" data-kind="cpp" d="M 697 186 L 697 224" stroke="#2563EB" stroke-dasharray="5 4" marker-end="url(#arrow-cpp)"/>
 
-    <!-- NaWServer -> NaDash & NaSDeck -->
+    <!-- NaWServer -> NaDash & NaFlexDeck -->
     <path data-from="NaWServer" data-to="NaDash" data-kind="cpp" d="M 600 186 L 600 200 Q 600 208 592 208 L 380 208 Q 372 208 372 216 L 372 520 Q 372 528 364 528 L 363 528 Q 358 528 358 536 L 358 552" stroke="#2563EB" marker-end="url(#arrow-cpp)"/>
-    <path data-from="NaWServer" data-to="NaSDeck" data-kind="cpp" d="M 600 186 L 600 200 Q 600 208 592 208 L 380 208 Q 372 208 372 216 L 372 520 Q 372 528 380 528 L 597 528 Q 605 528 605 536 L 605 552" stroke="#2563EB" marker-end="url(#arrow-cpp)"/>
-    <circle data-from="NaWServer" data-targets="NaDash,NaSDeck" data-kind="cpp" cx="372" cy="524" r="3" fill="#2563EB"/>
+    <path data-from="NaWServer" data-to="NaFlexDeck" data-kind="cpp" d="M 600 186 L 600 200 Q 600 208 592 208 L 380 208 Q 372 208 372 216 L 372 520 Q 372 528 380 528 L 597 528 Q 605 528 605 536 L 605 552" stroke="#2563EB" marker-end="url(#arrow-cpp)"/>
+    <circle data-from="NaWServer" data-targets="NaDash,NaFlexDeck" data-kind="cpp" cx="372" cy="524" r="3" fill="#2563EB"/>
 
-    <!-- NaCBORUIforLVGL -> NaDash & NaSDeck (C++) -->
+    <!-- NaCBORUIforLVGL -> NaDash & NaFlexDeck (C++) -->
     <path data-from="NaCBORUIforLVGL" data-to="NaDash" data-kind="cpp" d="M 465 344 L 465 508 Q 465 516 457 516 L 423 516 Q 415 516 415 524 L 415 552" stroke="#2563EB" marker-end="url(#arrow-cpp)"/>
-    <path data-from="NaCBORUIforLVGL" data-to="NaSDeck" data-kind="cpp" d="M 465 344 L 465 508 Q 465 516 473 516 L 652 516 Q 660 516 660 524 L 660 552" stroke="#2563EB" marker-end="url(#arrow-cpp)"/>
-    <circle data-from="NaCBORUIforLVGL" data-targets="NaDash,NaSDeck" data-kind="cpp" cx="465" cy="512" r="3" fill="#2563EB"/>
+    <path data-from="NaCBORUIforLVGL" data-to="NaFlexDeck" data-kind="cpp" d="M 465 344 L 465 508 Q 465 516 473 516 L 652 516 Q 660 516 660 524 L 660 552" stroke="#2563EB" marker-end="url(#arrow-cpp)"/>
+    <circle data-from="NaCBORUIforLVGL" data-targets="NaDash,NaFlexDeck" data-kind="cpp" cx="465" cy="512" r="3" fill="#2563EB"/>
 
-    <!-- NaCBORUIforLVGL -> NaSDeck (NuGet NaCBORUI.Codecs) -->
-    <path data-from="NaCBORUIforLVGL" data-to="NaSDeck" data-kind="dotnet" d="M 510 344 L 510 498 Q 510 506 518 506 L 767 506 Q 775 506 775 514 L 775 552" stroke="#7C3AED" marker-end="url(#arrow-dotnet)"/>
+    <!-- NaCBORUIforLVGL -> NaFlexDeck (NuGet NaCBORUI.Codecs) -->
+    <path data-from="NaCBORUIforLVGL" data-to="NaFlexDeck" data-kind="dotnet" d="M 510 344 L 510 498 Q 510 506 518 506 L 767 506 Q 775 506 775 514 L 775 552" stroke="#7C3AED" marker-end="url(#arrow-dotnet)"/>
 
     <!-- NaCBORUIforLVGL -> NaCBORUIDesigner (NuGet) -->
     <path data-from="NaCBORUIforLVGL" data-to="NaCBORUIDesigner" data-kind="dotnet" d="M 754 344 L 754 390" stroke="#7C3AED" marker-end="url(#arrow-dotnet)"/>
@@ -81,9 +81,9 @@
     <!-- SPLA -> NaCBORUIDesigner (NuGet) -->
     <path data-from="SPLA" data-to="NaCBORUIDesigner" data-kind="dotnet" d="M 885 186 L 885 362 Q 885 370 877 370 L 803 370 Q 795 370 795 378 L 795 390" stroke="#059669" marker-end="url(#arrow-spla)"/>
 
-    <!-- Плагины -> NaSDeck -->
-    <path data-from="NaCBORUIDesigner" data-to="NaSDeck" data-kind="plugin" d="M 808 498 L 808 552" stroke="#D97706" marker-end="url(#arrow-plugin)"/>
-    <path data-from="NaSeqMen" data-to="NaSDeck" data-kind="plugin" d="M 986 498 L 986 552" stroke="#D97706" marker-end="url(#arrow-plugin)"/>
+    <!-- Плагины -> NaFlexDeck -->
+    <path data-from="NaCBORUIDesigner" data-to="NaFlexDeck" data-kind="plugin" d="M 808 498 L 808 552" stroke="#D97706" marker-end="url(#arrow-plugin)"/>
+    <path data-from="NaSeqMen" data-to="NaFlexDeck" data-kind="plugin" d="M 986 498 L 986 552" stroke="#D97706" marker-end="url(#arrow-plugin)"/>
   </g>
 
   <!-- СЛОЙ 1: БАЗОВЫЕ БИБЛИОТЕКИ -->
@@ -250,8 +250,8 @@
       <text x="54" y="658" font-size="11.5" fill="#64748B">Потребляет: NaBTools · NaWFstore · NaWServer · NaCBORUI</text>
     </g>
 
-    <!-- NaSDeck -->
-    <g data-node="NaSDeck" filter="url(#card-shadow)" cursor="pointer">
+    <!-- NaFlexDeck -->
+    <g data-node="NaFlexDeck" filter="url(#card-shadow)" cursor="pointer">
       <rect x="486" y="556" width="638" height="122" rx="12" fill="#FFF7ED" stroke="#FB923C" stroke-width="1.6"/>
       <rect x="486" y="556" width="6" height="122" rx="3" fill="#EA580C"/>
       <rect x="504" y="572" width="38" height="38" rx="9" fill="#FFEDD5"/>
@@ -264,12 +264,12 @@
         <line x1="18" y1="4" x2="18" y2="20"/>
         <circle cx="18" cy="10" r="2.2" fill="#FFF7ED"/>
       </g>
-      <text x="554" y="588" font-size="15.5" font-weight="700" fill="#7C2D12">NaSDeck</text>
+      <text x="554" y="588" font-size="15.5" font-weight="700" fill="#7C2D12">NaFlexDeck</text>
       <rect x="942" y="572" width="166" height="22" rx="6" fill="#FFEDD5"/>
       <text x="1025" y="586.5" font-size="10.5" font-weight="600" fill="#C2410C" text-anchor="middle">Продукт + Плагины</text>
       <text x="554" y="608" font-size="11.5" fill="#9A3412">Универсальный сенсорный пульт (под любой экран и профиль)</text>
 
-      <!-- Два внутренних модуля NaSDeck -->
+      <!-- Два внутренних модуля NaFlexDeck -->
       <rect x="504" y="624" width="242" height="38" rx="8" fill="#FFEDD5" stroke="#FDBA74" stroke-width="1"/>
       <text x="625" y="647" font-size="11.5" font-weight="600" fill="#9A3412" text-anchor="middle">Прошивка: LVGL · OBS · MIDI/HID</text>
 

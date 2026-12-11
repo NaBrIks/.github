@@ -15,7 +15,7 @@ Bluetooth, Wi-Fi, веб-сервер, интерфейсы для встраи�
 
 | Иллюстрация | Проект | Назначение |
 | --- | --- | --- |
-| | [**NaSDeck**](https://github.com/NaBrIks/NaSDeck) | Сенсорный пульт на ESP32-S3 для управления OBS Studio и запуска команд через .NET-агент. |
+| | [**NaFlexDeck**](https://github.com/NaBrIks/NaFlexDeck) | Сенсорный пульт на ESP32-S3 для управления OBS Studio и запуска команд через .NET-агент. |
 | <a href="https://github.com/NaBrIks/NaSeqMen/blob/main/docs/images/preview.jpg"><img src="https://raw.githubusercontent.com/NaBrIks/NaSeqMen/main/docs/images/preview.jpg" width="112" alt="Визуальный редактор связей NaSeqMen"></a> | [**NaSeqMen**](https://github.com/NaBrIks/NaSeqMen) | Визуальный редактор связей между устройствами ввода, горячими клавишами, OBS Studio и скриптами C#. |
 | | [**NaDash**](https://github.com/NaBrIks/NaDash) | Бортовая панель на ESP32 для авто и мото. Показывает давление и температуру шин с BLE-датчиков на дисплее и в браузере. |
 | | [**NaCBORUIDesigner**](https://github.com/NaBrIks/NaCBORUIDesigner) | Визуальный и ИИ-редактор интерфейсов `NaCBORUIforLVGL` на .NET 11 MAUI (Windows / Android) с плагинной архитектурой. |

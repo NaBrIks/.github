@@ -54,12 +54,12 @@
     "dependsOn": []
   },
   {
-    "name": "NaSDeck",
-    "path": "NaSDeck",
-    "url": "https://github.com/NaBrIks/NaSDeck.git",
+    "name": "NaFlexDeck",
+    "path": "NaFlexDeck",
+    "url": "https://github.com/NaBrIks/NaFlexDeck.git",
     "branch": "main",
     "kind": "product-hybrid",
-    "publishes": ["plugin:NaSDeck.DesignerPlugin", "plugin:NaSDeck.SeqMenPlugin"],
+    "publishes": ["plugin:NaFlexDeck.DesignerPlugin", "plugin:NaFlexDeck.SeqMenPlugin"],
     "dependsOn": [
       "NaCBORUIforLVGL (idf + nuget)",
       "NaWServer (idf)",
