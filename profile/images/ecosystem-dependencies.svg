@@ -79,7 +79,10 @@
     <path data-from="NaCBORUIforLVGL" data-to="NaCBORUIDesigner" data-kind="dotnet" d="M 754 344 L 754 390" stroke="#7C3AED" marker-end="url(#arrow-dotnet)"/>
 
     <!-- SPLA -> NaCBORUIDesigner (NuGet) -->
-    <path data-from="SPLA" data-to="NaCBORUIDesigner" data-kind="dotnet" d="M 885 186 L 885 362 Q 885 370 877 370 L 803 370 Q 795 370 795 378 L 795 390" stroke="#059669" marker-end="url(#arrow-spla)"/>
+    <path data-from="SPLA" data-to="NaCBORUIDesigner" data-kind="dotnet" d="M 885 186 L 885 198 Q 885 206 877 206 L 860 206 Q 852 206 852 214 L 852 362 Q 852 370 844 370 L 803 370 Q 795 370 795 378 L 795 390" stroke="#059669" marker-end="url(#arrow-spla)"/>
+
+    <!-- NaTagBus -> NaSeqMen (NuGet) -->
+    <path data-from="NaTagBus" data-to="NaSeqMen" data-kind="dotnet" d="M 994 344 L 994 390" stroke="#7C3AED" marker-end="url(#arrow-dotnet)"/>
 
     <!-- Плагины -> NaFlexDeck -->
     <path data-from="NaCBORUIDesigner" data-to="NaFlexDeck" data-kind="plugin" d="M 808 498 L 808 552" stroke="#D97706" marker-end="url(#arrow-plugin)"/>
@@ -190,6 +193,30 @@
 
       <rect x="682" y="302" width="144" height="28" rx="7" fill="#EDE9FE" stroke="#C4B5FD" stroke-width="1"/>
       <text x="754" y="320" font-size="11" font-weight="600" fill="#5B21B6" text-anchor="middle">NuGet: Codecs (C#)</text>
+    </g>
+
+    <!-- NaTagBus -->
+    <g data-node="NaTagBus" filter="url(#card-shadow)" cursor="pointer">
+      <rect x="864" y="228" width="260" height="116" rx="12" fill="#F5F3FF" stroke="#A78BFA" stroke-width="1.6"/>
+      <rect x="864" y="228" width="6" height="116" rx="3" fill="#7C3AED"/>
+      <rect x="880" y="242" width="36" height="36" rx="9" fill="#EDE9FE"/>
+      <!-- Иконка Шина тэгов -->
+      <g transform="translate(886, 248)" fill="none" stroke="#7C3AED" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 7h16M4 12h16M4 17h16"/>
+        <circle cx="8" cy="7" r="1.5" fill="#7C3AED"/>
+        <circle cx="15" cy="12" r="1.5" fill="#7C3AED"/>
+        <circle cx="10" cy="17" r="1.5" fill="#7C3AED"/>
+      </g>
+      <text x="926" y="257" font-size="14.5" font-weight="700" fill="#4C1D95">NaTagBus</text>
+      <rect x="1020" y="242" width="90" height="20" rx="6" fill="#EDE9FE"/>
+      <text x="1065" y="255.5" font-size="10.5" font-weight="600" fill="#6D28D9" text-anchor="middle">MIT · Гибрид</text>
+      <text x="926" y="276" font-size="11.5" fill="#5B21B6">Протокол шины тэгов</text>
+
+      <rect x="880" y="302" width="124" height="28" rx="7" fill="#DBEAFE" stroke="#93C5FD" stroke-width="1"/>
+      <text x="942" y="320" font-size="10.5" font-weight="600" fill="#1E40AF" text-anchor="middle">C++17 · IDF · Pico</text>
+
+      <rect x="1012" y="302" width="98" height="28" rx="7" fill="#EDE9FE" stroke="#C4B5FD" stroke-width="1"/>
+      <text x="1061" y="320" font-size="10.5" font-weight="600" fill="#5B21B6" text-anchor="middle">NuGet: NaTagBus</text>
     </g>
 
     <!-- СЛОЙ 3: ПЛАТФОРМЫ .NET И SDK -->
