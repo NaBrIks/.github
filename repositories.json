@@ -51,6 +51,15 @@
     "branch": "main",
     "kind": "app-and-sdk-dotnet",
     "publishes": ["nuget:NaSeqMen.Core"],
+    "dependsOn": ["NaTagBus (nuget:NaTagBus)"]
+  },
+  {
+    "name": "NaTagBus",
+    "path": "NaTagBus",
+    "url": "https://github.com/NaBrIks/NaTagBus.git",
+    "branch": "main",
+    "kind": "library-hybrid",
+    "publishes": ["idf-component:natagbus", "cmake:NaTagBus", "nuget:NaTagBus"],
     "dependsOn": []
   },
   {

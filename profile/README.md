@@ -10,6 +10,7 @@ Bluetooth, Wi-Fi, веб-сервер, интерфейсы для встраи�
 | <a href="https://github.com/NaBrIks/NaCBORUIforLVGL/blob/master/docs/images/readme-s3-cockpit.png"><img src="https://raw.githubusercontent.com/NaBrIks/NaCBORUIforLVGL/master/docs/images/readme-s3-cockpit.png" width="112" alt="Демонстрационный экран NaCBORUIforLVGL"></a> | [**NaCBORUIforLVGL**](https://github.com/NaBrIks/NaCBORUIforLVGL) | Редактор и среда выполнения интерфейсов LVGL. Экраны, стили и привязки к данным описываются в CBOR. |
 | <a href="https://github.com/NaBrIks/NaBTools/blob/main/docs/images/semaps-architecture.png"><img src="https://raw.githubusercontent.com/NaBrIks/NaBTools/main/docs/images/semaps-architecture.png" width="112" alt="Архитектура Bluetooth-библиотеки NaBTools"></a> | [**NaBTools**](https://github.com/NaBrIks/NaBTools) | Библиотека для Bluetooth на ESP32. Сканирование BLE, разбор пакетов, модули устройств и инструменты исследования. |
 | | [**NaWFstore**](https://github.com/NaBrIks/NaWFstore) | Библиотека управления Wi-Fi для ESP-IDF. Хранит профили сетей в NVS, выбирает сеть по приоритету и восстанавливает соединение. |
+| | [**NaTagBus**](https://github.com/NaBrIks/NaTagBus) | Гибридный протокол шины тэгов (`.NET 11` NuGet + безаллокационный `C++17` для ESP-IDF, CMake и RP2350 Pico 2 W). |
 
 ## Прикладные программы
 

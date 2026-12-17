@@ -16,12 +16,12 @@
   ```powershell
   dotnet nuget add source C:\GitKOE\local\nuget --name GitKOE.Local
   ```
-  Если в `%AppData%\NuGet\NuGet.Config` включена секция `<packageSourceMapping>`, добавьте туда маппинг для `GitKOE.Local` (`SPLA.*`, `NaCBORUI.*`, `NaSeqMen.*`, `NaFlexDeck.*`), иначе NuGet пропустит локальный фид при восстановлении.
+  Если в `%AppData%\NuGet\NuGet.Config` включена секция `<packageSourceMapping>`, добавьте туда маппинг для `GitKOE.Local` (`SPLA.*`, `NaCBORUI.*`, `NaSeqMen.*`, `NaTagBus.*`, `NaFlexDeck.*`), иначе NuGet пропустит локальный фид при восстановлении.
 - После стабилизации и проверки пакеты публикуются на **`NuGet.org`** — в `.csproj` и `Directory.Packages.props` ничего менять не требуется.
 
 ## 3. Скрипт `PackNuGet.ps1` для агентов
 
-Каждый репозиторий, выпускающий NuGet-пакеты (`SPLA`, `NaCBORUIforLVGL`, `NaCBORUIDesigner`, `NaSeqMen`), предоставляет в корне скрипт `PackNuGet.ps1` со стандартным параметром:
+Каждый репозиторий, выпускающий NuGet-пакеты (`SPLA`, `NaCBORUIforLVGL`, `NaCBORUIDesigner`, `NaSeqMen`, `NaTagBus`), предоставляет в корне скрипт `PackNuGet.ps1` со стандартным параметром:
 ```powershell
 .\PackNuGet.ps1 [-OutputDir C:\GitKOE\local\nuget] [-Configuration Release]
 ```
