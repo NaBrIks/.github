@@ -23,4 +23,4 @@ Bluetooth, Wi-Fi, веб-сервер, интерфейсы для встраи�
 
 ## Архитектура и зависимости
 
-![Карта зависимостей экосистемы NaBrIks](./images/ecosystem-dependencies.svg)
+![Карта зависимостей экосистемы NaBrIks](./images/ecosystem-dependencies.ru.svg)
