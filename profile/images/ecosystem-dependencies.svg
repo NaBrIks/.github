@@ -6,16 +6,10 @@
       <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.08"/>
     </filter>
     <marker id="arrow-cpp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#2563EB"/>
-    </marker>
-    <marker id="arrow-ble" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#0284C7"/>
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#0B5FFF"/>
     </marker>
     <marker id="arrow-dotnet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#7C3AED"/>
-    </marker>
-    <marker id="arrow-spla" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#059669"/>
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#C81E45"/>
     </marker>
     <marker id="arrow-plugin" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
       <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#D97706"/>
@@ -32,19 +26,19 @@
 
     <!-- Legend -->
     <g transform="translate(728, 24)">
-      <rect x="0" y="0" width="160" height="30" rx="8" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
-      <line x1="12" y1="15" x2="32" y2="15" stroke="#2563EB" stroke-width="2.2"/>
-      <circle cx="32" cy="15" r="2.5" fill="#2563EB"/>
-      <text x="40" y="19" font-size="11.5" font-weight="600" fill="#1E40AF">idf_component (C++)</text>
+      <rect x="0" y="0" width="164" height="30" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1"/>
+      <line x1="12" y1="15" x2="34" y2="15" stroke="#0B5FFF" stroke-width="3"/>
+      <circle cx="34" cy="15" r="3" fill="#0B5FFF"/>
+      <text x="42" y="19" font-size="11.5" font-weight="600" fill="#1E40AF">idf_component (C++)</text>
 
-      <rect x="170" y="0" width="146" height="30" rx="8" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1"/>
-      <line x1="182" y1="15" x2="202" y2="15" stroke="#7C3AED" stroke-width="2.2"/>
-      <circle cx="202" cy="15" r="2.5" fill="#7C3AED"/>
-      <text x="210" y="19" font-size="11.5" font-weight="600" fill="#5B21B6">NuGet (.NET)</text>
+      <rect x="172" y="0" width="144" height="30" rx="8" fill="#FFF1F2" stroke="#FDA4AF" stroke-width="1"/>
+      <line x1="182" y1="15" x2="206" y2="15" stroke="#C81E45" stroke-width="3" stroke-dasharray="9 4"/>
+      <circle cx="206" cy="15" r="3" fill="#C81E45"/>
+      <text x="214" y="19" font-size="11.5" font-weight="600" fill="#9F1239">NuGet (.NET)</text>
 
-      <rect x="326" y="0" width="150" height="30" rx="8" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1"/>
-      <line x1="338" y1="15" x2="358" y2="15" stroke="#D97706" stroke-width="2.2"/>
-      <circle cx="358" cy="15" r="2.5" fill="#D97706"/>
+      <rect x="324" y="0" width="152" height="30" rx="8" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1"/>
+      <line x1="336" y1="15" x2="358" y2="15" stroke="#D97706" stroke-width="3"/>
+      <circle cx="358" cy="15" r="3" fill="#D97706"/>
       <text x="366" y="19" font-size="11.5" font-weight="600" fill="#92400E">Plugin SDK</text>
     </g>
   </g>
@@ -92,36 +86,36 @@
   </g>
 
   <!-- DEPENDENCY ARROWS -->
-  <g fill="none" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+  <g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
     <!-- NaWServer -> NaCBORUIforLVGL (optional integrations/examples) -->
-    <path data-from="NaWServer" data-to="NaCBORUIforLVGL" data-kind="cpp" d="M 256 202 L 269 202" stroke="#2563EB" stroke-dasharray="4 3" marker-end="url(#arrow-cpp)"/>
+    <path data-from="NaWServer" data-to="NaCBORUIforLVGL" data-kind="cpp" d="M 256 202 L 269 202" stroke="#0B5FFF" stroke-width="2.4" stroke-dasharray="3 3" marker-end="url(#arrow-cpp)"/>
 
     <!-- Foundation -> Target Devices -->
-    <path data-from="Foundation" data-to="TargetDevices" data-kind="cpp" d="M 264 288 L 264 851" stroke="#2563EB" stroke-width="2.6" marker-end="url(#arrow-cpp)"/>
+    <path data-from="Foundation" data-to="TargetDevices" data-kind="cpp" d="M 264 288 L 264 851" stroke="#0B5FFF" stroke-width="3.6" marker-end="url(#arrow-cpp)"/>
 
     <!-- NaCBORUIforLVGL -> NaCBORUIDesigner (NuGet) -->
-    <path data-from="NaCBORUIforLVGL" data-to="NaCBORUIDesigner" data-kind="dotnet" d="M 440 274 L 440 469 Q 440 476 447 476 L 665 476 Q 672 476 672 483 L 672 491" stroke="#7C3AED" marker-end="url(#arrow-dotnet)"/>
+    <path data-from="NaCBORUIforLVGL" data-to="NaCBORUIDesigner" data-kind="dotnet" d="M 440 274 L 440 469 Q 440 476 447 476 L 665 476 Q 672 476 672 483 L 672 491" stroke="#C81E45" stroke-dasharray="9 4" marker-end="url(#arrow-dotnet)"/>
 
     <!-- NaBTools -> NaDash (BLE/C++) -->
-    <path data-from="NaBTools" data-to="NaDash" data-kind="cpp" d="M 560 274 L 560 885" stroke="#0284C7" marker-end="url(#arrow-ble)"/>
+    <path data-from="NaBTools" data-to="NaDash" data-kind="cpp" d="M 560 274 L 560 885" stroke="#0B5FFF" marker-end="url(#arrow-cpp)"/>
 
     <!-- NaWFstore -> Target Devices (C++) -->
-    <path data-from="NaWFstore" data-to="TargetDevices" data-kind="cpp" d="M 890 274 L 890 851" stroke="#2563EB" marker-end="url(#arrow-cpp)"/>
+    <path data-from="NaWFstore" data-to="TargetDevices" data-kind="cpp" d="M 890 274 L 890 851" stroke="#0B5FFF" marker-end="url(#arrow-cpp)"/>
 
     <!-- SPLA -> NaCBORUIDesigner (NuGet) -->
-    <path data-from="SPLA" data-to="NaCBORUIDesigner" data-kind="dotnet" d="M 736 440 L 736 491" stroke="#059669" marker-end="url(#arrow-spla)"/>
+    <path data-from="SPLA" data-to="NaCBORUIDesigner" data-kind="dotnet" d="M 736 440 L 736 491" stroke="#C81E45" stroke-dasharray="9 4" marker-end="url(#arrow-dotnet)"/>
 
     <!-- NaCBORUIDesigner -> NaFlexDeck (Plugin SDK) -->
     <path data-from="NaCBORUIDesigner" data-to="NaFlexDeck" data-kind="plugin" d="M 736 618 L 736 885" stroke="#D97706" marker-end="url(#arrow-plugin)"/>
 
     <!-- NaTagBus -> NaSeqMen (NuGet) -->
-    <path data-from="NaTagBus" data-to="NaSeqMen" data-kind="dotnet" d="M 1092 274 L 1092 671" stroke="#7C3AED" marker-end="url(#arrow-dotnet)"/>
+    <path data-from="NaTagBus" data-to="NaSeqMen" data-kind="dotnet" d="M 1040 274 L 1040 671" stroke="#C81E45" stroke-dasharray="9 4" marker-end="url(#arrow-dotnet)"/>
 
     <!-- NaSeqMen -> NaFlexDeck (Plugin SDK) -->
-    <path data-from="NaSeqMen" data-to="NaFlexDeck" data-kind="plugin" d="M 1092 798 L 1092 885" stroke="#D97706" marker-end="url(#arrow-plugin)"/>
+    <path data-from="NaSeqMen" data-to="NaFlexDeck" data-kind="plugin" d="M 1028 798 L 1028 885" stroke="#D97706" marker-end="url(#arrow-plugin)"/>
 
     <!-- NaTagBus -> NaFlexDeck (C++17 / IDF) -->
-    <path data-from="NaTagBus" data-to="NaFlexDeck" data-kind="cpp" d="M 1148 274 L 1148 291 Q 1148 298 1155 298 L 1209 298 Q 1216 298 1216 305 L 1216 947 Q 1216 954 1209 954 L 1191 954" stroke="#2563EB" marker-end="url(#arrow-cpp)"/>
+    <path data-from="NaTagBus" data-to="NaFlexDeck" data-kind="cpp" d="M 1162 274 L 1162 885" stroke="#0B5FFF" marker-end="url(#arrow-cpp)"/>
   </g>
 
   <!-- LAYER 1: LIBRARIES (w=208, h=144) -->
@@ -282,21 +276,21 @@
     <!-- LAYER 4: DESKTOP APPS (w=208, h=124) -->
     <!-- NaSeqMen -->
     <g data-node="NaSeqMen" filter="url(#card-shadow)" cursor="pointer">
-      <rect x="988" y="674" width="208" height="124" rx="12" fill="#FFFBEB" stroke="#FBBF24" stroke-width="1.5"/>
-      <rect x="988" y="674" width="6" height="124" rx="3" fill="#D97706"/>
-      <rect x="1004" y="687" width="32" height="32" rx="8" fill="#FEF3C7"/>
-      <g transform="translate(1008, 691)" fill="none" stroke="#B45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="924" y="674" width="208" height="124" rx="12" fill="#FFFBEB" stroke="#FBBF24" stroke-width="1.5"/>
+      <rect x="924" y="674" width="6" height="124" rx="3" fill="#D97706"/>
+      <rect x="940" y="687" width="32" height="32" rx="8" fill="#FEF3C7"/>
+      <g transform="translate(944, 691)" fill="none" stroke="#B45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
         <circle cx="5" cy="7" r="2.5"/>
         <circle cx="5" cy="17" r="2.5"/>
         <circle cx="19" cy="12" r="2.5"/>
         <path d="M7.5 8l9 3.5M7.5 16l9-3.5"/>
       </g>
-      <text x="1044" y="701" font-size="14.5" font-weight="700" fill="#78350F">NaSeqMen</text>
-      <rect x="1044" y="708" width="118" height="17" rx="5" fill="#FEF3C7"/>
-      <text x="1103" y="720" font-size="10" font-weight="600" fill="#B45309" text-anchor="middle">Desktop · .NET 11</text>
-      <text x="1004" y="744" font-size="11" fill="#334155">Visual graph router</text>
-      <text x="1004" y="761" font-size="11" fill="#334155">Events, values &amp; actions</text>
-      <text x="1004" y="782" font-size="10.5" font-weight="600" fill="#B45309">NuGet: Core · Plugin SDK</text>
+      <text x="980" y="701" font-size="14.5" font-weight="700" fill="#78350F">NaSeqMen</text>
+      <rect x="980" y="708" width="118" height="17" rx="5" fill="#FEF3C7"/>
+      <text x="1039" y="720" font-size="10" font-weight="600" fill="#B45309" text-anchor="middle">Desktop · .NET 11</text>
+      <text x="940" y="744" font-size="11" fill="#334155">Visual graph router</text>
+      <text x="940" y="761" font-size="11" fill="#334155">Events, values &amp; actions</text>
+      <text x="940" y="782" font-size="10.5" font-weight="600" fill="#B45309">NuGet: Core · Plugin SDK</text>
     </g>
 
     <!-- LAYER 5: EMBEDDED APPS (w=556, h=132) -->
