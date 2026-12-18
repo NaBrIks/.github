@@ -1,26 +1,29 @@
 # NaBrIks
 
-Bluetooth, Wi-Fi, веб-сервер, интерфейсы для встраиваемых устройств и прикладные проекты для ESP32 и Windows.
+> **Language:** English | [Русский](README.ru.md)
 
-## Библиотеки
+Bluetooth, Wi-Fi, embedded web server, LVGL UI runtime, and desktop/device applications for ESP32, RP2350, and .NET.
 
-| Иллюстрация | Проект | Назначение |
+## Libraries
+
+| Preview | Project | Description |
 | --- | --- | --- |
-| <a href="https://github.com/NaBrIks/NaWServer/blob/main/docs/images/nawserver-capabilities.png"><img src="https://raw.githubusercontent.com/NaBrIks/NaWServer/main/docs/images/nawserver-capabilities.png" width="112" alt="Схема возможностей NaWServer"></a> | [**NaWServer**](https://github.com/NaBrIks/NaWServer) | Переносимый веб-сервер с HTTP, WebSocket и SSE для ESP32, Pico 2 W, Windows и Linux. |
-| <a href="https://github.com/NaBrIks/NaCBORUIforLVGL/blob/master/docs/images/readme-s3-cockpit.png"><img src="https://raw.githubusercontent.com/NaBrIks/NaCBORUIforLVGL/master/docs/images/readme-s3-cockpit.png" width="112" alt="Демонстрационный экран NaCBORUIforLVGL"></a> | [**NaCBORUIforLVGL**](https://github.com/NaBrIks/NaCBORUIforLVGL) | Редактор и среда выполнения интерфейсов LVGL. Экраны, стили и привязки к данным описываются в CBOR. |
-| <a href="https://github.com/NaBrIks/NaBTools/blob/main/docs/images/semaps-architecture.png"><img src="https://raw.githubusercontent.com/NaBrIks/NaBTools/main/docs/images/semaps-architecture.png" width="112" alt="Архитектура Bluetooth-библиотеки NaBTools"></a> | [**NaBTools**](https://github.com/NaBrIks/NaBTools) | Библиотека для Bluetooth на ESP32. Сканирование BLE, разбор пакетов, модули устройств и инструменты исследования. |
-| | [**NaWFstore**](https://github.com/NaBrIks/NaWFstore) | Библиотека управления Wi-Fi для ESP-IDF. Хранит профили сетей в NVS, выбирает сеть по приоритету и восстанавливает соединение. |
-| | [**NaTagBus**](https://github.com/NaBrIks/NaTagBus) | Гибридный протокол шины тэгов (`.NET 11` NuGet + безаллокационный `C++17` для ESP-IDF, CMake и RP2350 Pico 2 W). |
+| <a href="https://github.com/NaBrIks/NaWServer/blob/main/docs/images/nawserver-capabilities.png"><img src="https://raw.githubusercontent.com/NaBrIks/NaWServer/main/docs/images/nawserver-capabilities.png" width="112" alt="NaWServer capabilities diagram"></a> | [**NaWServer**](https://github.com/NaBrIks/NaWServer) | Portable embedded web server supporting HTTP, WebSocket, SSE, and MCP transport for ESP32, Pico 2 W, Windows, and Linux. |
+| <a href="https://github.com/NaBrIks/NaCBORUIforLVGL/blob/main/docs/images/readme-s3-cockpit.png"><img src="https://raw.githubusercontent.com/NaBrIks/NaCBORUIforLVGL/main/docs/images/readme-s3-cockpit.png" width="112" alt="NaCBORUIforLVGL demo screen"></a> | [**NaCBORUIforLVGL**](https://github.com/NaBrIks/NaCBORUIforLVGL) | UI contracts, codecs, and LVGL runtime where screens, styles, and data bindings are encoded in CBOR. |
+| <a href="https://github.com/NaBrIks/NaBTools/blob/main/docs/images/semaps-architecture.png"><img src="https://raw.githubusercontent.com/NaBrIks/NaBTools/main/docs/images/semaps-architecture.png" width="112" alt="NaBTools Bluetooth architecture"></a> | [**NaBTools**](https://github.com/NaBrIks/NaBTools) | Bluetooth/BLE library for ESP32 with scanning, packet decoding, device modules, and diagnostic tools. |
+| | [**NaWFstore**](https://github.com/NaBrIks/NaWFstore) | Wi-Fi profile manager for ESP-IDF storing prioritized network profiles in NVS with automatic fallback and recovery. |
+| | [**NaTagBus**](https://github.com/NaBrIks/NaTagBus) | Hybrid tag bus protocol (`.NET 11` NuGet + zero-allocation `C++17` for ESP-IDF, CMake, and RP2350 Pico 2 W). |
 
-## Прикладные программы
+## Applications & Tooling
 
-| Иллюстрация | Проект | Назначение |
+| Preview | Project | Description |
 | --- | --- | --- |
-| | [**NaFlexDeck**](https://github.com/NaBrIks/NaFlexDeck) | Сенсорный пульт на ESP32-S3 для управления OBS Studio и запуска команд через .NET-агент. |
-| <a href="https://github.com/NaBrIks/NaSeqMen/blob/main/docs/images/preview.jpg"><img src="https://raw.githubusercontent.com/NaBrIks/NaSeqMen/main/docs/images/preview.jpg" width="112" alt="Визуальный редактор связей NaSeqMen"></a> | [**NaSeqMen**](https://github.com/NaBrIks/NaSeqMen) | Визуальный редактор связей между устройствами ввода, горячими клавишами, OBS Studio и скриптами C#. |
-| | [**NaDash**](https://github.com/NaBrIks/NaDash) | Бортовая панель на ESP32 для авто и мото. Показывает давление и температуру шин с BLE-датчиков на дисплее и в браузере. |
-| | [**NaCBORUIDesigner**](https://github.com/NaBrIks/NaCBORUIDesigner) | Визуальный и ИИ-редактор интерфейсов `NaCBORUIforLVGL` на .NET 11 MAUI (Windows / Android) с плагинной архитектурой. |
+| | [**NaFlexDeck**](https://github.com/NaBrIks/NaFlexDeck) | Universal ESP32-S3 touch control deck with a `.NET` host agent and plugins for `NaCBORUIDesigner` and `NaSeqMen`. |
+| <a href="https://github.com/NaBrIks/NaSeqMen/blob/main/docs/images/preview.jpg"><img src="https://raw.githubusercontent.com/NaBrIks/NaSeqMen/main/docs/images/preview.jpg" width="112" alt="NaSeqMen visual graph router"></a> | [**NaSeqMen**](https://github.com/NaBrIks/NaSeqMen) | Universal `.NET 11` visual graph router connecting input events, values, actions, plugins, and the `NaTagBus` bus. |
+| | [**NaDash**](https://github.com/NaBrIks/NaDash) | Automotive and motorcycle ESP32 telemetry dashboard displaying BLE TPMS tire pressure and temperature on LVGL and web UI. |
+| | [**NaCBORUIDesigner**](https://github.com/NaBrIks/NaCBORUIDesigner) | Visual and AI-assisted UI studio for `NaCBORUIforLVGL` built with .NET 11 MAUI (Windows / Android) and a plugin SDK. |
+| <a href="https://github.com/NaBrIks/NaBootloader/blob/main/docs/images/nabootloader-cover.webp"><img src="https://raw.githubusercontent.com/NaBrIks/NaBootloader/main/docs/images/nabootloader-cover.webp" width="112" alt="NaBootloader service firmware"></a> | [**NaBootloader**](https://github.com/NaBrIks/NaBootloader) | Standalone service firmware for application recovery, network OTA updates, flash partitioning, and LittleFS file management on ESP32-S3 and RP2350 Pico 2 W. |
 
-## Архитектура и зависимости
+## Architecture & Dependencies
 
-![Карта зависимостей экосистемы NaBrIks](./images/ecosystem-dependencies.ru.svg)
+![NaBrIks Ecosystem Dependencies](./images/ecosystem-dependencies.svg)
