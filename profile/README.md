@@ -4,7 +4,7 @@
 
 Bluetooth, Wi-Fi, embedded web server, LVGL UI runtime, and desktop/device applications for ESP32, RP2350, and .NET.
 
-## Libraries
+## Embedded & Hybrid Libraries
 
 | Preview | Project | Description |
 | --- | --- | --- |
@@ -13,6 +13,12 @@ Bluetooth, Wi-Fi, embedded web server, LVGL UI runtime, and desktop/device appli
 | <a href="https://github.com/NaBrIks/NaBTools/blob/main/docs/images/semaps-architecture.png"><img src="https://raw.githubusercontent.com/NaBrIks/NaBTools/main/docs/images/semaps-architecture.png" width="112" alt="NaBTools Bluetooth architecture"></a> | [**NaBTools**](https://github.com/NaBrIks/NaBTools) | Bluetooth/BLE library for ESP32 with scanning, packet decoding, device modules, and diagnostic tools. |
 | | [**NaWFstore**](https://github.com/NaBrIks/NaWFstore) | Wi-Fi profile manager for ESP-IDF storing prioritized network profiles in NVS with automatic fallback and recovery. |
 | | [**NaTagBus**](https://github.com/NaBrIks/NaTagBus) | Hybrid tag bus protocol (`.NET 11` NuGet + zero-allocation `C++17` for ESP-IDF, CMake, and RP2350 Pico 2 W). |
+
+## Web & .NET Libraries
+
+| Preview | Project | Description |
+| --- | --- | --- |
+| <a href="https://github.com/NaBrIks/NaWebUI/blob/main/docs/images/overview.png"><img src="https://raw.githubusercontent.com/NaBrIks/NaWebUI/main/docs/images/overview.png" width="112" alt="NaWebUI gallery overview"></a> | [**NaWebUI**](https://github.com/NaBrIks/NaWebUI) | Compact high-density industrial UI component library for .NET 11 Blazor Interactive Server and standalone zero-dependency HTML/CSS/ESM. |
 
 ## Applications & Tooling
 
@@ -23,6 +29,12 @@ Bluetooth, Wi-Fi, embedded web server, LVGL UI runtime, and desktop/device appli
 | | [**NaDash**](https://github.com/NaBrIks/NaDash) | Automotive and motorcycle ESP32 telemetry dashboard displaying BLE TPMS tire pressure and temperature on LVGL and web UI. |
 | | [**NaCBORUIDesigner**](https://github.com/NaBrIks/NaCBORUIDesigner) | Visual and AI-assisted UI studio for `NaCBORUIforLVGL` built with .NET 11 MAUI (Windows / Android) and a plugin SDK. |
 | <a href="https://github.com/NaBrIks/NaBootloader/blob/main/docs/images/nabootloader-cover.webp"><img src="https://raw.githubusercontent.com/NaBrIks/NaBootloader/main/docs/images/nabootloader-cover.webp" width="112" alt="NaBootloader service firmware"></a> | [**NaBootloader**](https://github.com/NaBrIks/NaBootloader) | Standalone service firmware for application recovery, network OTA updates, flash partitioning, and LittleFS file management on ESP32-S3 and RP2350 Pico 2 W. |
+
+## Engineering Standards
+
+| Preview | Project | Description |
+| --- | --- | --- |
+| | [**NaDevLaw**](https://github.com/NaBrIks/NaDevLaw) | Universal engineering constitution, invariants, and mechanical guards for developers and AI agents (primary text maintained in Russian). |
 
 ## Architecture & Dependencies
 

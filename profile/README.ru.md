@@ -4,7 +4,7 @@
 
 Bluetooth, Wi-Fi, веб-сервер, интерфейсы для встраиваемых устройств и прикладные проекты для ESP32, RP2350 и .NET.
 
-## Библиотеки
+## Встраиваемые и гибридные библиотеки
 
 | Иллюстрация | Проект | Назначение |
 | --- | --- | --- |
@@ -13,6 +13,12 @@ Bluetooth, Wi-Fi, веб-сервер, интерфейсы для встраи�
 | <a href="https://github.com/NaBrIks/NaBTools/blob/main/docs/images/semaps-architecture.png"><img src="https://raw.githubusercontent.com/NaBrIks/NaBTools/main/docs/images/semaps-architecture.png" width="112" alt="Архитектура Bluetooth-библиотеки NaBTools"></a> | [**NaBTools**](https://github.com/NaBrIks/NaBTools) | Библиотека для Bluetooth на ESP32. Сканирование BLE, разбор пакетов, модули устройств и инструменты исследования. |
 | | [**NaWFstore**](https://github.com/NaBrIks/NaWFstore) | Библиотека управления Wi-Fi для ESP-IDF. Хранит профили сетей в NVS, выбирает сеть по приоритету и восстанавливает соединение. |
 | | [**NaTagBus**](https://github.com/NaBrIks/NaTagBus) | Гибридный протокол шины тэгов (`.NET 11` NuGet + безаллокационный `C++17` для ESP-IDF, CMake и RP2350 Pico 2 W). |
+
+## Веб- и .NET-библиотеки
+
+| Иллюстрация | Проект | Назначение |
+| --- | --- | --- |
+| <a href="https://github.com/NaBrIks/NaWebUI/blob/main/docs/images/overview.png"><img src="https://raw.githubusercontent.com/NaBrIks/NaWebUI/main/docs/images/overview.png" width="112" alt="Обзор галереи NaWebUI"></a> | [**NaWebUI**](https://github.com/NaBrIks/NaWebUI) | Компактная библиотека индустриальных UI-компонентов для `.NET 11` Blazor Interactive Server и автономного HTML/CSS/ESM без внешних зависимостей. |
 
 ## Прикладные программы и сервисы
 
@@ -23,6 +29,12 @@ Bluetooth, Wi-Fi, веб-сервер, интерфейсы для встраи�
 | | [**NaDash**](https://github.com/NaBrIks/NaDash) | Бортовая панель на ESP32 для авто и мото. Показывает давление и температуру шин с BLE-датчиков на дисплее и в браузере. |
 | | [**NaCBORUIDesigner**](https://github.com/NaBrIks/NaCBORUIDesigner) | Визуальный и ИИ-редактор интерфейсов `NaCBORUIforLVGL` на .NET 11 MAUI (Windows / Android) с плагинной архитектурой. |
 | <a href="https://github.com/NaBrIks/NaBootloader/blob/main/docs/images/nabootloader-cover.webp"><img src="https://raw.githubusercontent.com/NaBrIks/NaBootloader/main/docs/images/nabootloader-cover.webp" width="112" alt="Сервисный загрузчик NaBootloader"></a> | [**NaBootloader**](https://github.com/NaBrIks/NaBootloader) | Сервисный загрузчик и контур восстановления прошивки, разделов Flash и файлов для ESP32-S3 и RP2350 Pico 2 W. |
+
+## Инженерные стандарты
+
+| Иллюстрация | Проект | Назначение |
+| --- | --- | --- |
+| | [**NaDevLaw**](https://github.com/NaBrIks/NaDevLaw) | Универсальная инженерная конституция, инварианты и механические проверки для разработчиков и ИИ-агентов (основной текст ведётся на русском). |
 
 ## Архитектура и зависимости
 
