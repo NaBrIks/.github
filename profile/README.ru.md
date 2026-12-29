@@ -34,7 +34,7 @@ Bluetooth, Wi-Fi, веб-сервер, интерфейсы для встраи�
 
 | Иллюстрация | Проект | Назначение |
 | --- | --- | --- |
-| | [**NaDevLaw**](https://github.com/NaBrIks/NaDevLaw) | Универсальная инженерная конституция, инварианты и механические проверки для разработчиков и ИИ-агентов (основной текст ведётся на русском). |
+| <a href="https://github.com/NaBrIks/NaDevLaw/blob/main/docs/images/nadevlaw-cover.jpg"><img src="https://raw.githubusercontent.com/NaBrIks/NaDevLaw/main/docs/images/nadevlaw-cover.jpg" width="112" alt="NaDevLaw: инженерная конституция против Quick & Dirty"></a> | [**NaDevLaw**](https://github.com/NaBrIks/NaDevLaw) | Универсальная инженерная конституция, инварианты и механические проверки для разработчиков и ИИ-агентов (основной текст ведётся на русском). |
 
 ## Архитектура и зависимости
 

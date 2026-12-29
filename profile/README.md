@@ -34,7 +34,7 @@ Bluetooth, Wi-Fi, embedded web server, LVGL UI runtime, and desktop/device appli
 
 | Preview | Project | Description |
 | --- | --- | --- |
-| | [**NaDevLaw**](https://github.com/NaBrIks/NaDevLaw) | Universal engineering constitution, invariants, and mechanical guards for developers and AI agents (primary text maintained in Russian). |
+| <a href="https://github.com/NaBrIks/NaDevLaw/blob/main/docs/images/nadevlaw-cover.jpg"><img src="https://raw.githubusercontent.com/NaBrIks/NaDevLaw/main/docs/images/nadevlaw-cover.jpg" width="112" alt="NaDevLaw engineering constitution vs Quick & Dirty"></a> | [**NaDevLaw**](https://github.com/NaBrIks/NaDevLaw) | Universal engineering constitution, invariants, and mechanical guards for developers and AI agents (primary text maintained in Russian). |
 
 ## Architecture & Dependencies
 
