@@ -35,6 +35,7 @@ Bluetooth, Wi-Fi, embedded web server, LVGL UI runtime, and desktop/device appli
 | Preview | Project | Description |
 | --- | --- | --- |
 | <a href="https://github.com/NaBrIks/NaDevLaw/blob/main/docs/images/nadevlaw-cover.jpg"><img src="https://raw.githubusercontent.com/NaBrIks/NaDevLaw/main/docs/images/nadevlaw-cover.jpg" width="112" alt="NaDevLaw engineering constitution vs Quick & Dirty"></a> | [**NaDevLaw**](https://github.com/NaBrIks/NaDevLaw) | Universal engineering constitution, invariants, and mechanical guards for developers and AI agents (primary text maintained in Russian). |
+| <a href="https://github.com/NaBrIks/NaDevLaw.Editor/blob/main/docs/images/nadevlaw-editor-cover.jpg"><img src="https://raw.githubusercontent.com/NaBrIks/NaDevLaw.Editor/main/docs/images/nadevlaw-editor-cover.jpg" width="112" alt="NaDevLaw.Editor scholar robot"></a> | [**NaDevLaw.Editor**](https://github.com/NaBrIks/NaDevLaw.Editor) | Flat-file `.NET 11` Blazor Server editor for `NaDevLaw` constitution rules and mechanical guards (built on `NaWebUI`). |
 
 ## Architecture & Dependencies
 
